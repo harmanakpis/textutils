@@ -1,0 +1,29 @@
+.red-mode .nav-link {
+  color: white !important;
+}
+
+.red-mode .nav-link:hover {
+  color: #ffb3b3 !important;
+}
+
+.dark-mode .nav-link {
+  color: #f8f9fa;
+}
+
+.light-mode .nav-link {
+  color: #212529;
+}
+/* Light Mode */
+.light-mode {
+  border-bottom: 2px solid #dee2e6;
+}
+
+/* Dark Mode */
+.dark-mode {
+  border-bottom: 2px solid #444;
+}
+
+/* Red Mode */
+.red-mode {
+  border-bottom: 2px solid #ffb3b3;
+}
